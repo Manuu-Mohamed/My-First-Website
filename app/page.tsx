@@ -5,7 +5,7 @@ import Link from "next/link"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import { GitBranch, Link as LinkIcon, MessageCircle } from "lucide-react"
+import { Mail, MapPin, Phone, CheckSquare2 } from "lucide-react"
 import { Spotlight } from "@/components/ui/spotlight"
 import { ContainerTextFlip } from "@/components/ui/container-text-flip"
 import ProjectsSection from "@/components/ProjectsSection"
@@ -59,24 +59,45 @@ export default function Home() {
             </div>
 
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-              <Button asChild>
-                <Link href="/projects">View My Work</Link>
-              </Button>
-              <Button variant="outline" asChild>
-                <Link href="/contact">Contact Me</Link>
-              </Button>
             </div>
 
-            <div className="flex items-center gap-4 text-foreground/70">
-              <Link href="#" aria-label="GitHub" className="transition hover:text-foreground">
-                <GitBranch className="h-6 w-6" />
-              </Link>
-              <Link href="#" aria-label="LinkedIn" className="transition hover:text-foreground">
-                <LinkIcon className="h-6 w-6" />
-              </Link>
-              <Link href="#" aria-label="Twitter" className="transition hover:text-foreground">
-                <MessageCircle className="h-6 w-6" />
-              </Link>
+            <div className="space-y-4">
+              <div className="flex flex-wrap items-center gap-3">
+                <Button variant="outline" className="rounded-xl bg-background/60 backdrop-blur-sm" asChild>
+                  <Link href="#" aria-label="GitHub">
+                    GitHub
+                  </Link>
+                </Button>
+                <Button variant="outline" className="rounded-xl bg-background/60 backdrop-blur-sm" asChild>
+                  <Link href="#" aria-label="LinkedIn">
+                    LinkedIn
+                  </Link>
+                </Button>
+                <Button variant="outline" className="rounded-xl bg-background/60 backdrop-blur-sm" asChild>
+                  <Link href="#" aria-label="Twitter">
+                    Twitter
+                  </Link>
+                </Button>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-3 text-sm text-foreground/75">
+                <span className="inline-flex items-center gap-2 rounded-xl border border-border/50 bg-background/60 px-3 py-2 backdrop-blur-sm">
+                  <Phone className="h-4 w-4 text-foreground/70" />
+                  <span className="font-medium text-foreground/80">+254723221212</span>
+                </span>
+                <span className="inline-flex items-center gap-2 rounded-xl border border-border/50 bg-background/60 px-3 py-2 backdrop-blur-sm">
+                  <Mail className="h-4 w-4 text-foreground/70" />
+                  <span className="font-medium text-foreground/80">manuumohamed@gmail.com</span>
+                </span>
+                <span className="inline-flex items-center gap-2 rounded-xl border border-border/50 bg-background/60 px-3 py-2 backdrop-blur-sm">
+                  <MapPin className="h-4 w-4 text-foreground/70" />
+                  <span className="font-medium text-foreground/80">Mombasa, KE (Remote)</span>
+                </span>
+                <span className="inline-flex items-center gap-2 rounded-xl border border-border/50 bg-background/60 px-3 py-2 backdrop-blur-sm">
+                  <CheckSquare2 className="h-4 w-4 text-emerald-500" />
+                  <span className="font-medium text-foreground/80">open</span>
+                </span>
+              </div>
             </div>
           </div>
 
